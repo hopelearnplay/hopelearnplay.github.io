@@ -175,10 +175,10 @@ img{display:block; max-width:100%; height:auto}
 .menu-toggle[aria-expanded="true"] .icon-open{display:none}
 .menu-toggle[aria-expanded="false"] .icon-close{display:none}
 
-@media (min-width:901px){
+@media (min-width:1281px){
   .nav-cta{display:none}
 }
-@media (max-width:900px){
+@media (max-width:1280px){
   .primary-nav{
     position:fixed; inset:var(--header-h) 0 0 0; height:calc(100dvh - var(--header-h));
     background:var(--cream); flex-direction:column; justify-content:flex-start;
@@ -655,3 +655,10 @@ dialog#confirmDialog::backdrop{background:rgba(46,33,64,.55); backdrop-filter:bl
   }
   .reveal{opacity:1; transform:none}
 }
+
+/* Enrollment links and payment guidance */
+.billing-overview{margin:28px 0; padding:28px}
+.billing-overview p:last-child{margin-bottom:0}
+.enrollment-handoff{max-width:760px; margin-inline:auto}
+.handoff-actions{display:flex; flex-wrap:wrap; gap:14px; margin:24px 0}
+.handoff-actions .btn{flex:1 1 220px}
